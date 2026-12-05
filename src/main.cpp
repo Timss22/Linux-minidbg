@@ -94,7 +94,7 @@ int main(int argc, char* argv[]){
     else if (pid >= 1){
         //execute debugger
         //parent
-        std::cout << "Started debugging process" << pid << '\n';
+        std::cout << "Started debugging process " << pid << '\n';
         debugger dbg{prog, pid};
         dbg.run();
 

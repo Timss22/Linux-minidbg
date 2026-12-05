@@ -1,0 +1,8 @@
+# Compiled debugger and object files
+minidbg
+*.o
+build/
+
+# Compiled example programs (keep the .c source files)
+examples/*
+!examples/*.c
